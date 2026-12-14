@@ -2,7 +2,7 @@
 
 Data Analyst and Data Scientist with 2+ years of experience across marketing analytics, business intelligence, data workflows, and applied machine learning. I hold a Specialized Master's in Big Data Analytics for Business from IESEG School of Management and a BBA in Marketing from Dayananda Sagar University.
 
-I focus on turning messy datasets into clear reporting, reliable pipelines, and practical models that teams actually use. I am open to Data Analyst, BI, and Data Scientist roles in Bangalore.
+I focus on turning messy datasets into clear reporting, reliable pipelines, and practical models that teams actually use. I am open to Data Analyst, BI, and Data Scientist roles in Paris / Bangalore.
 
 ---
 
